@@ -40,17 +40,9 @@
         <td>isAuthenticated</td>
         <td th:text="${user.authenticated}"></td>
     </tr>
-
     <tr>
         <td>Client Registration Id</td>
         <td th:text="${user.authorizedClientRegistrationId}"></td>
-    </tr>
-
-    <tr th:each="ga: ${user.authorities}">
-
-        <td>Granted Authority: <span th:text="${ga.class.simpleName}"></span></td>
-        <td th:text="${ga.authority}"></td>
-
     </tr>
     </tbody>
 </table>
